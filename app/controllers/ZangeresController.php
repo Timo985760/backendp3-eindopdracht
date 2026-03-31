@@ -40,8 +40,12 @@ class ZangeresController extends BaseController
         ];
 
         if ($_SERVER["REQUEST_METHOD"] == "POST") {
-            if (empty($_POST['naam'])) {
-                $data['errors']['naam'] = 'Voor een naam in';
+            if (empty($_POST['voornaam'])) {
+                $data['errors']['voornaam'] = 'Voor een voornaam in';
+            }
+
+            if (empty($_POST['achternaam'])) {
+                $data['errors']['achternaam'] = 'Voor een achternaam in';
             }
 
             if (empty($_POST['genre'])) {
@@ -52,12 +56,16 @@ class ZangeresController extends BaseController
                 $data['errors']['land'] = 'Voor een land in';
             }
 
-            if (empty($_POST['leeftijd'])) {
-                $data['errors']['leeftijd'] = 'Voor een leeftijd in';
+            if (empty($_POST['grammyawards'])) {
+                $data['errors']['grammyawards'] = 'Voor het aantal Grammy awards in';
             }
 
             if (empty($_POST['vermogen'])) {
                 $data['errors']['vermogen'] = 'Voor een vermogen in';
+            }
+
+            if (empty($_POST['geboortedatum'])) {
+                $data['errors']['geboortedatum'] = 'Voor een geboortedatum in';
             }
 
             if (empty($data['errors'])) {
@@ -89,8 +97,12 @@ class ZangeresController extends BaseController
         $data['zangeres'] = $this->zangeresModel->getZangeresById($id);
 
         if ($_SERVER["REQUEST_METHOD"] == "POST") {
-            if (empty($_POST['naam'])) {
-                $data['errors']['naam'] = 'Voor een naam in';
+            if (empty($_POST['voornaam'])) {
+                $data['errors']['voornaam'] = 'Voor een voornaam in';
+            }
+
+            if (empty($_POST['achternaam'])) {
+                $data['errors']['achternaam'] = 'Voor een achternaam in';
             }
 
             if (empty($_POST['genre'])) {
@@ -101,12 +113,16 @@ class ZangeresController extends BaseController
                 $data['errors']['land'] = 'Voor een land in';
             }
 
-            if (empty($_POST['leeftijd'])) {
-                $data['errors']['leeftijd'] = 'Voor een leeftijd in';
+            if (empty($_POST['grammyawards'])) {
+                $data['errors']['grammyawards'] = 'Voor het aantal Grammy awards in';
             }
 
             if (empty($_POST['vermogen'])) {
                 $data['errors']['vermogen'] = 'Voor een vermogen in';
+            }
+
+            if (empty($_POST['geboortedatum'])) {
+                $data['errors']['geboortedatum'] = 'Voor een geboortedatum in';
             }
 
             if (empty($data['errors'])) {
